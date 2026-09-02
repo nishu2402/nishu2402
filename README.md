@@ -730,8 +730,9 @@ class NisargChasmawala_MissionPlan:
 
 <div align="center">
   <img src="https://capsule-render.vercel.app/api?type=rect&height=8&color=0:CCFF00,50:00FFCC,100:0033FF&animation=twinkling" width="100%" alt="Header Line" />
-  
-  <br />
+
+<br>
+<br />
 
   <img src="https://streak-stats.demolab.com/?user=nishu2402&theme=dark&background=0d1117&ring=00ff41&fire=00ff41&currStreakNum=00ff41&currStreakLabel=00ff41&sideNums=00cc33&sideLabels=00ff41&dates=00cc33&hide_border=true" width="100%" alt="Live Threat Activity Monitor" />
 </div>
