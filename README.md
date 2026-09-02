@@ -728,14 +728,12 @@ class NisargChasmawala_MissionPlan:
 
 ## `[ 13 ]` 📈 **RECONNAISSANCE: LIVE ACTIVITY GRAPH**
 
-<p align="center">
-  <img src="https://capsule-render.vercel.app/api?type=rect&height=8&color=0:CCFF00,50:00FFCC,100:0033FF&animation=twinkling" width="100%"/>
-</p>
-
 <div align="center">
+  <img src="https://capsule-render.vercel.app/api?type=rect&height=8&color=0:CCFF00,50:00FFCC,100:0033FF&animation=twinkling" width="100%" alt="Header Line" />
+  
+  <br />
 
-<img width="100%" src="https://github-readme-activity-graph.vercel.app/graph?username=nishu2402&theme=react-dark&bg_color=0d1117&color=00ff41&line=00ff41&point=00cc33&area_color=003300&area=true&hide_border=true&custom_title=LIVE+THREAT+ACTIVITY+MONITOR" />
-
+  <img src="https://streak-stats.demolab.com/?user=nishu2402&theme=dark&background=0d1117&ring=00ff41&fire=00ff41&currStreakNum=00ff41&currStreakLabel=00ff41&sideNums=00cc33&sideLabels=00ff41&dates=00cc33&hide_border=true" width="100%" alt="Live Threat Activity Monitor" />
 </div>
 
 ---
