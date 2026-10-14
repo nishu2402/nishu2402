@@ -713,7 +713,7 @@ Orchestrated a **7-week Hybrid Agile-PRINCE2** project for an autonomous AI cybe
 
 | 🎓 Degree | 🏛️ Institution | 📅 | 📊 | 🔗 |
 |:---|:---|:---:|:---:|:--:|
-| **MSc Cyber Security** | Birmingham City University, UK | Exp. `2027` | — | — |
+| **MSc Cyber Security** | Birmingham City University, UK | `2026` | — | — |
 | **BE · Computer Science & Engineering** | SN Patel Institute of Technology (GTU), India | `2024` | **7.86 CGPA** | [![View](https://img.shields.io/badge/VIEW-76FF33?style=flat-square&labelColor=0a0a0a)](https://nishu2402.github.io/Certificates/Degree/BE%20degree.pdf) |
 | **Diploma · Computer Engineering** | N.G. Patel Polytechnic College (GTU), India | `2021` | **7.80 CGPA** | [![View](https://img.shields.io/badge/VIEW-76FF33?style=flat-square&labelColor=0a0a0a)](https://nishu2402.github.io/Certificates/Degree/Diploma%20degree.pdf) |
 | **Class 10 · SSC (CBSE)** | Kendriya Vidyalaya No.1, Surat | `2017` | — | [![View](https://img.shields.io/badge/VIEW-76FF33?style=flat-square&labelColor=0a0a0a)](https://nishu2402.github.io/Certificates/Degree/10th%20result%20.pdf) |
