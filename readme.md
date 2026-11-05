@@ -13,7 +13,7 @@
 </p>
 
 <!-- ─────────── TYPING ANIMATION ─────────── -->
-<img src="https://readme-typing-svg.demolab.com?font=Share+Tech+Mono&weight=700&size=18&duration=2200&pause=700&color=00FF41&background=0D1117&center=true&vCenter=true&width=950&lines=%24+whoami+%E2%86%92+Nisarg+Chasmawala+%7C+Offensive+Security+Engineer+%7C+Penetration+Tester;%24+cat+%2Fetc%2Fcerts+%E2%86%92+CPENT+%7C+CEH+Master+%7C+CHFI+%7C+ISO+27001+%2B+27701+Lead+Auditor;%24+tail+engagements.log+%E2%86%92+HEAVEN+%7C+1%2C800%2B+checks+%7C+167+findings+%7C+Nehemiah+Housing;%24+cat+%2Froot%2Fresearch+%E2%86%92+Peer-reviewed+%40+ICETCS+%7C+evasion+attacks+on+phishing+detectors;%24+cat+wins.log+%E2%86%92+1st+BCU+Cyber+Security+Society+%7C+Runner-Up+BCU+AI+%7C+Top+5+UniHack;%24+grep+score+%2Fvar%2Flog%2Fml+%E2%86%92+DDoS+99.99%25+acc+%7C+Malware+98.47%25+F1+%7C+CVSS+R%C2%B2+0.9988;%24+cat+%2Fetc%2Feducation+%E2%86%92+MSc+Cyber+Security+%7C+Birmingham+City+University+%7C+2026;%24+sudo+apt+install+safer-digital-world+%E2%86%92+INITIALISING...+%5BOK%5D" alt="Typing SVG" />
+<img src="https://readme-typing-svg.demolab.com?font=Share+Tech+Mono&weight=700&size=18&duration=2200&pause=700&color=00FF41&background=0D1117&center=true&vCenter=true&width=950&lines=%24+whoami+%E2%86%92+Nisarg+Chasmawala+%7C+Offensive+Security+Engineer+%7C+Penetration+Tester;%24+cat+%2Fetc%2Fcerts+%E2%86%92+CPENT+%7C+CEH+Master+%7C+CHFI+%7C+ISO+27001+%2B+27701+Lead+Auditor;%24+tail+engagements.log+%E2%86%92+HEAVEN+%7C+1%2C800%2B+checks+%7C+167+findings+%7C+Nehemiah+Housing;%24+cat+%2Froot%2Fresearch+%E2%86%92+Peer-reviewed+%40+ICETCS+%7C+evasion+attacks+on+phishing+detectors;%24+cat+wins.log+%E2%86%92+1st+BCU+Cyber+Security+Society+%7C+Runner-Up+BCU+AI+%7C+Top+5+UniHack;%24+grep+score+%2Fvar%2Flog%2Fml+%E2%86%92+DDoS+99.99%25+acc+%7C+Malware+98.47%25+F1+%7C+CVSS+R%C2%B2+0.9988;%24+cat+%2Fetc%2Feducation+%E2%86%92+MSc+Cyber+Security+%28Distinction%29+%7C+Birmingham+City+University;%24+sudo+apt+install+safer-digital-world+%E2%86%92+INITIALISING...+%5BOK%5D" alt="Typing SVG" />
 
 <br/><br/>
 
@@ -70,7 +70,7 @@
 
 </div>
 
-I'm an offensive security engineer and penetration tester in the UK. I finished my MSc in Cyber Security at Birmingham City University in September 2026, and I hold CPENT, CEH Master, CHFI, and ISO 27001 Lead Auditor among more than 20 certifications. I'm now looking for a full-time penetration testing role.
+I'm an offensive security engineer and penetration tester in the UK. I finished my MSc in Cyber Security at Birmingham City University in September 2026 and was awarded a Distinction. Among more than 20 certifications, I hold CPENT, CEH Master, CHFI, and ISO 27001 and 27701 Lead Auditor. I'm now looking for a full-time penetration testing role.
 
 For my master's project I was the lead security consultant for Nehemiah Housing Association, a £9.1M social housing provider supporting 4,000 residents. I ran my own framework, HEAVEN, against their live cloud platforms, public web applications, and internal networks: over 1,800 non-disruptive checks that found 167 vulnerabilities, including a critical unauthenticated SQL injection candidate. I presented a board-level, finance-aligned remediation roadmap and delivered an 11-part toolkit (patch management, MFA enforcement, custom runbooks) for achieving and keeping IASME Cyber Essentials certification.
 
@@ -102,7 +102,7 @@ My two main projects are HEAVEN and HEAVEN-GeoIntel. In HEAVEN, an LLM proposes 
 ║  >> ROLE      :  Offensive Security Engineer | Penetration Tester          ║
 ║  >> LOCATION  :  England, United Kingdom                                   ║
 ║  >> EDUCATION :  MSc Cyber Security · Birmingham City University           ║
-║                  Completed September 2026                                  ║
+║                  Distinction (77.11%) · September 2026                     ║
 ║                                                                            ║
 ║  >> ENGAGEMENT:  Lead Security Consultant · Nehemiah Housing (MSc)         ║
 ║                  HEAVEN · 1,800+ checks · 167 vulnerabilities triaged      ║
@@ -680,9 +680,9 @@ Also used in my projects and coursework: `Shodan` · `Magnet AXIOM` · `Magnet�
 
 | 🎓 Degree | 🏛️ Institution | 📅 | 📊 | 🔗 |
 |:---|:---|:---:|:---:|:--:|
-| **MSc Cyber Security** | Birmingham City University, UK | `2026‑09` | — | — |
-| **BE · Computer Science & Engineering** | SN Patel Institute of Technology (GTU), India | `2023‑05` | **7.86 CGPA** | [![View](https://img.shields.io/badge/VIEW-76FF33?style=flat-square)](https://nishu2402.github.io/Certificates/Degree/BE%20degree.pdf) |
-| **Diploma · Computer Engineering** | N.G. Patel Polytechnic College (GTU), India | `2020‑05` | **7.80 CGPA** | [![View](https://img.shields.io/badge/VIEW-76FF33?style=flat-square)](https://nishu2402.github.io/Certificates/Degree/Diploma%20degree.pdf) |
+| **MSc Cyber Security** | Birmingham City University, UK | `2026‑09` | **Distinction**<br>77.11% | [![View](https://img.shields.io/badge/VIEW-76FF33?style=flat-square)](https://nishu2402.github.io/Certificates/Degree/MSc%20degree.pdf) |
+| **BE · Computer Science & Engineering** | SN Patel Institute of Technology (GTU), India | `2023‑05` | **Distinction**<br>7.86 CGPA | [![View](https://img.shields.io/badge/VIEW-76FF33?style=flat-square)](https://nishu2402.github.io/Certificates/Degree/BE%20degree.pdf) |
+| **Diploma · Computer Engineering** | N.G. Patel Polytechnic College (GTU), India | `2020‑05` | **Distinction**<br>7.80 CGPA | [![View](https://img.shields.io/badge/VIEW-76FF33?style=flat-square)](https://nishu2402.github.io/Certificates/Degree/Diploma%20degree.pdf) |
 | **Class 10 · SSC (CBSE)** | Kendriya Vidyalaya No.1, Surat | `2017‑04` | — | [![View](https://img.shields.io/badge/VIEW-76FF33?style=flat-square)](https://nishu2402.github.io/Certificates/Degree/10th%20result%20.pdf) |
 
 </div>
