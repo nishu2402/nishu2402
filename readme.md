@@ -13,7 +13,7 @@
 </p>
 
 <!-- ─────────── TYPING ANIMATION ─────────── -->
-<img src="https://readme-typing-svg.demolab.com?font=Share+Tech+Mono&weight=700&size=18&duration=2200&pause=700&color=00FF41&background=0D1117&center=true&vCenter=true&width=950&lines=%24+whoami+%E2%86%92+Nisarg+Chasmawala+%7C+Offensive+Security+Engineer+%7C+Penetration+Tester;%24+cat+%2Fetc%2Fcerts+%E2%86%92+CPENT+%7C+CEH+Master+%7C+CHFI+%7C+ISO+27001+%2B+27701+Lead+Auditor;%24+tail+engagements.log+%E2%86%92+HEAVEN+%7C+1%2C800%2B+checks+%7C+167+findings+%7C+Nehemiah+Housing;%24+cat+%2Froot%2Fresearch+%E2%86%92+Peer-reviewed+%40+ICETCS+%7C+evasion+attacks+on+phishing+detectors;%24+cat+wins.log+%E2%86%92+1st+BCU+Cyber+Security+Society+%7C+Runner-Up+BCU+AI+%7C+Top+5+UniHack;%24+grep+score+%2Fvar%2Flog%2Fml+%E2%86%92+DDoS+99.99%25+acc+%7C+Malware+98.47%25+F1+%7C+CVSS+R%C2%B2+0.9988;%24+cat+%2Fetc%2Feducation+%E2%86%92+MSc+Cyber+Security+%28Distinction%29+%7C+Birmingham+City+University;%24+sudo+apt+install+safer-digital-world+%E2%86%92+INITIALISING...+%5BOK%5D" alt="Typing SVG" />
+<img src="https://readme-typing-svg.demolab.com?font=Share+Tech+Mono&weight=700&size=18&duration=2200&pause=700&color=00FF41&background=0D1117&center=true&vCenter=true&width=950&lines=%24+whoami+%E2%86%92+Nisarg+Chasmawala+%7C+Offensive+Security+Engineer+%7C+Penetration+Tester;%24+cat+%2Fetc%2Fcerts+%E2%86%92+CPENT+%7C+CEH+Master+%7C+CHFI+%7C+ISO+27001+%2B+27701+Lead+Auditor;%24+tail+engagements.log+%E2%86%92+HEAVEN+%7C+1%2C800%2B+checks+%7C+167+findings+%7C+Nehemiah+Housing;%24+cat+%2Froot%2Fresearch+%E2%86%92+Peer-reviewed+%40+ICETCS+%7C+evasion+attacks+on+phishing+detectors;%24+cat+wins.log+%E2%86%92+1st+BCU+Cyber+Security+Society+%7C+Runner-Up+BCU+AI+%7C+Top+5+UniHack;%24+cat+ctf.log+%E2%86%92+3rd+Place+%7C+BCU+Cyber+Defence+SOC+launch+CTF+%7C+invited+guest+speaker;%24+grep+score+%2Fvar%2Flog%2Fml+%E2%86%92+DDoS+99.99%25+acc+%7C+Malware+98.47%25+F1+%7C+CVSS+R%C2%B2+0.9988;%24+cat+%2Fetc%2Feducation+%E2%86%92+MSc+Cyber+Security+%28Distinction%29+%7C+Birmingham+City+University;%24+sudo+apt+install+safer-digital-world+%E2%86%92+INITIALISING...+%5BOK%5D" alt="Typing SVG" />
 
 <br/><br/>
 
@@ -52,10 +52,10 @@
 <img src="https://img.shields.io/badge/☠_ISO_27701-Lead_Auditor-76FF33?style=flat-square&labelColor=0a0a0a&color=76FF33"/>
 <img src="https://img.shields.io/badge/☠_CCST_×3-Cisco-76FF33?style=flat-square&labelColor=0a0a0a&color=76FF33"/>
 <img src="https://img.shields.io/badge/☠_CRTOM-Red_Team_Leaders-76FF33?style=flat-square&labelColor=0a0a0a&color=76FF33"/>
-<img src="https://img.shields.io/badge/☠_CLLMSE-LLM_Security_Expert-76FF33?style=flat-square&labelColor=0a0a0a&color=76FF33"/>
 <img src="https://img.shields.io/badge/☠_CLLMSP-LLM_Security_Pro-76FF33?style=flat-square&labelColor=0a0a0a&color=76FF33"/>
 <img src="https://img.shields.io/badge/☠_CTIGA-Red_Team_Leaders-76FF33?style=flat-square&labelColor=0a0a0a&color=76FF33"/>
 <img src="https://img.shields.io/badge/☠_EHE-96%25-76FF33?style=flat-square&labelColor=0a0a0a&color=76FF33"/>
+<img src="https://img.shields.io/badge/☠_CSF-Cloud_Security-76FF33?style=flat-square&labelColor=0a0a0a&color=76FF33"/>
 <img src="https://img.shields.io/badge/☠_CCNA-Trained-76FF33?style=flat-square&labelColor=0a0a0a&color=76FF33"/>
 
 </div>
@@ -74,7 +74,9 @@ I'm an offensive security engineer and penetration tester in the UK. I finished 
 
 For my master's project I was the lead security consultant for Nehemiah Housing Association, a £9.1M social housing provider supporting 4,000 residents. I ran my own framework, HEAVEN, against their live cloud platforms, public web applications, and internal networks: over 1,800 non-disruptive checks that found 167 vulnerabilities, including a critical unauthenticated SQL injection candidate. I presented a board-level, finance-aligned remediation roadmap and delivered an 11-part toolkit (patch management, MFA enforcement, custom runbooks) for achieving and keeping IASME Cyber Essentials certification.
 
-My two main projects are HEAVEN and HEAVEN-GeoIntel. In HEAVEN, an LLM proposes likely weaknesses and deterministic detectors have to confirm each one through active exploitation before it is reported. HEAVEN-GeoIntel is an offline-first OSINT platform that maps seven identifier types into one link-analysis graph. I've also built an AWS IAM risk analyser that took first place at a BCU cybersecurity hackathon, machine-learning detectors for DDoS traffic and Android malware, and a CVSS predictor trained on 337,705 CVEs. With Jatin Kumar I co-led peer-reviewed research on evasion attacks against phishing detectors, presented at ICETCS.
+My two main projects are HEAVEN and HEAVEN-GeoIntel. In HEAVEN, an LLM proposes likely weaknesses and deterministic detectors have to confirm each one through active exploitation before it is reported. HEAVEN-GeoIntel is an offline-first OSINT platform that maps seven identifier types into one link-analysis graph.
+
+I've also built an AWS IAM risk analyser that took first place at a BCU cybersecurity hackathon, machine-learning detectors for DDoS traffic and Android malware, and a CVSS predictor trained on 337,705 CVEs. At the launch of BCU's Cyber Defence SOC, a teammate and I placed third in the capture-the-flag competition, and I was invited to speak about security tools. With Jatin Kumar I co-led peer-reviewed research on evasion attacks against phishing detectors, presented at ICETCS.
 
 ---
 
@@ -112,8 +114,8 @@ My two main projects are HEAVEN and HEAVEN-GeoIntel. In HEAVEN, an LLM proposes 
 ║                                                                            ║
 ║  >> CERTS     :  CPENT | CEH Master | CEH v13 | CHFI | EHE 96%             ║
 ║                  ISO 27001 LA | ISO 27701 LA | CCST ×3 | CCNA (trained)    ║
-║                  CRTOM | CTIGA | CCEP | CCPC | CLLMSE | CLLMSP | CHTAP     ║
-║                  CORE (Hackviser) | Log Analysis | TOEFL iBT 91/120        ║
+║                  CRTOM | CTIGA | CCEP | CCPC | CLLMSP | CHTAP              ║
+║                  Cloud Security (CSF) | CORE | Log Analysis | TOEFL 91/120 ║
 ║                                                                            ║
 ║  >> FLAGSHIP  :  » HEAVEN · Autonomous Pentest & Risk-Scoring Engine       ║
 ║                  observe-plan-act AI planner · hybrid ML (R²=0.91)         ║
@@ -132,9 +134,10 @@ My two main projects are HEAVEN and HEAVEN-GeoIntel. In HEAVEN, an LLM proposes 
 ║                  CVSS Prediction   · R² = 0.9988     | MAE = 0.0400        ║
 ║                  IoT Flow Predict  · R² = 0.9999     | MAE = 0.0010        ║
 ║                                                                            ║
-║  >> HACKATHON :  🥇 1st Place · BCU Cyber Security Society Hackathon       ║
+║  >> HACK & CTF:  🥇 1st Place · BCU Cyber Security Society Hackathon       ║
 ║                  Project: Aegis-IAM Dashboard | STEAMhouse, UK             ║
 ║                  🥈 Runner-Up · BCU AI Hackathon 2026 | RAG QA             ║
+║                  🥉 3rd Place · CTF, BCU Cyber Defence SOC Launch          ║
 ║                  🏅 Top 5 Finalist · UniHack 2026 | AquaSense AI           ║
 ║                                                                            ║
 ║  >> MISSION   :  Uncover vulnerabilities. Secure critical systems.         ║
@@ -482,7 +485,7 @@ This review assesses how mature AI-driven autonomous penetration testing is acro
 
 ---
 
-## `[ 05 ]` 🥇 **HACKATHONS: BATTLE RECORD**
+## `[ 05 ]` 🥇 **HACKATHONS & CTF: BATTLE RECORD**
 
 <p align="center">
   <img src="https://capsule-render.vercel.app/api?type=rect&height=8&color=0:CCFF00,50:00FFCC,100:0033FF&animation=twinkling" width="100%"/>
@@ -535,7 +538,27 @@ This review assesses how mature AI-driven autonomous penetration testing is acro
 ╚════════════════════════════════════════════════════════════════════════╝
 ```
 
-[![Repo](https://img.shields.io/badge/HACKATHON_REPO-BCU__AI__Hackathon-76FF33?style=for-the-badge&logo=github&logoColor=white&labelColor=0d1117)](https://github.com/humblefool1997/BCU_Hackathon) [![Certificate](https://img.shields.io/badge/VIEW_CERTIFICATE-76FF33?style=for-the-badge)](https://nishu2402.github.io/Certificates/Hackathon/BCU%20AI%20Hackathon%202026.pdf)
+[![Repo](https://img.shields.io/badge/HACKATHON_REPO-BCU--AI--Hackathon-76FF33?style=for-the-badge&logo=github&logoColor=white&labelColor=0d1117)](https://github.com/humblefool1997/BCU_Hackathon) [![Certificate](https://img.shields.io/badge/VIEW_CERTIFICATE-76FF33?style=for-the-badge)](https://nishu2402.github.io/Certificates/Hackathon/BCU%20AI%20Hackathon%202026.pdf)
+
+```
+╔════════════════════════════════════════════════════════════════════════╗
+║                                                                        ║
+║  🥉  3RD PLACE · CAPTURE THE FLAG (CTF) COMPETITION                    ║
+║       BCU Cyber Defence SOC Launch, Birmingham City University, UK     ║
+║                                                                        ║
+║  FOCUS    :  Practical Offensive & Defensive Security                  ║
+║             Reconnaissance & Exploitation                              ║
+║                                                                        ║
+║  ▸ Took 3rd place overall and a competition prize at the inaugural     ║
+║    launch of BCU's Cyber Defence SOC, against strong opposition        ║
+║    and under strict time limits.                                       ║
+║  ▸ Worked in a two-person team on reconnaissance, exploitation and     ║
+║    problem-solving across real-world scenarios to capture flags        ║
+║    and climb the leaderboard.                                          ║
+║  ▸ Invited guest speaker at the launch, presenting security tools.     ║
+║                                                                        ║
+╚════════════════════════════════════════════════════════════════════════╝
+```
 
 ```
 ╔════════════════════════════════════════════════════════════════════════╗
@@ -576,29 +599,29 @@ This review assesses how mature AI-driven autonomous penetration testing is acro
 
 | 🏅 | Certification | Issuer | Date | Score / Credential | 🔗 Verify |
 |:--:|:---|:--|:---:|:---|:--:|
-| <img src="https://www.google.com/s2/favicons?domain=eccouncil.org&sz=128" width="50" alt="EC-Council"> | **CPENT** · Certified Penetration Tester Professional | EC-Council | `2024‑11` | `ECC6970842153` | [![View](https://img.shields.io/badge/VIEW%20CERT-76FF33?style=flat-square)](https://nishu2402.github.io/Certificates/EC%20COUNCIL/CPENT/CPENT-Certificate.pdf) |
-| <img src="https://www.google.com/s2/favicons?domain=eccouncil.org&sz=128" width="50" alt="EC-Council"> | **CEH Master** · Certified Ethical Hacker Master | EC-Council | `2024‑04` | `ECC1382059467` | [![View](https://img.shields.io/badge/VIEW%20CERT-76FF33?style=flat-square)](https://nishu2402.github.io/Certificates/EC%20COUNCIL/CEH%20MASTERS/CEH_Master_Certificate.pdf) |
-| <img src="https://www.google.com/s2/favicons?domain=eccouncil.org&sz=128" width="50" alt="EC-Council"> | **CEH Practical** | EC-Council | `2024‑04` | `180/200` · `ECC7804965321` | [![View](https://img.shields.io/badge/VIEW%20CERT-76FF33?style=flat-square)](https://nishu2402.github.io/Certificates/EC%20COUNCIL/CEH%20PRACTICAL/CEH_Practical_Certificate.pdf) |
-| <img src="https://www.google.com/s2/favicons?domain=eccouncil.org&sz=128" width="50" alt="EC-Council"> | **CEH v13** · Certified Ethical Hacker | EC-Council | `2025‑12` | `ID 776964` | [![View](https://img.shields.io/badge/VIEW%20CERT-76FF33?style=flat-square)](https://nishu2402.github.io/Certificates/EC%20COUNCIL/CEH%20/CEH%20v13/ECC-Evaluation-Certificate.pdf) |
-| <img src="https://www.google.com/s2/favicons?domain=eccouncil.org&sz=128" width="50" alt="EC-Council"> | **CEH** · Certified Ethical Hacker | EC-Council | `2024‑01` | `91.2%` · `ECC5081642397` | [![View](https://img.shields.io/badge/VIEW%20CERT-76FF33?style=flat-square)](https://nishu2402.github.io/Certificates/EC%20COUNCIL/CEH%20/CEH%20v12/CEH_Certificate.pdf) |
-| <img src="https://www.google.com/s2/favicons?domain=eccouncil.org&sz=128" width="50" alt="EC-Council"> | **CHFI** · Computer Hacking Forensic Investigator | EC-Council | `2023‑12` | `90.7%` · `ECC4925367081` | [![View](https://img.shields.io/badge/VIEW%20CERT-76FF33?style=flat-square)](https://nishu2402.github.io/Certificates/EC%20COUNCIL/CHFI/CHFI_Certificate.pdf) |
-| <img src="https://s3.amazonaws.com/thinkific-import/1003487/lUsavwvSF6CHisDPSezg_Mastermind%20Seal%20LeadAuditor%202048x2028.png" width="50" alt="Mastermind"> | **ISO/IEC 27001:2022 Lead Auditor** | Mastermind | `2026‑01` | `ttuf1fci7e` | [![View](https://img.shields.io/badge/VIEW%20CERT-76FF33?style=flat-square)](https://nishu2402.github.io/Certificates/master%20mind/ISO%2027001_2022%20Lead%20Auditor.pdf) |
-| <img src="https://s3.amazonaws.com/thinkific-import/1003487/lUsavwvSF6CHisDPSezg_Mastermind%20Seal%20LeadAuditor%202048x2028.png" width="50" alt="Mastermind"> | **ISO/IEC 27701:2025 Lead Auditor** | Mastermind | `2026‑06` | `e0b15gpw6t` | [![View](https://img.shields.io/badge/VIEW%20CERT-76FF33?style=flat-square)](https://nishu2402.github.io/Certificates/master%20mind/ISO%2027701_2025%20Lead%20Auditor.pdf) |
-| <img src="https://www.google.com/s2/favicons?domain=cisco.com&sz=128" width="50" alt="Cisco"> | **CCST Cybersecurity** · Cisco Certified Support Technician | Cisco | `2026‑06` | `wETwJ-48cp` | [![View](https://img.shields.io/badge/VIEW%20CERT-76FF33?style=flat-square)](https://nishu2402.github.io/Certificates/Cisco/Cisco%20Certified%20Support%20Technician%20Cybersecurity.pdf) |
-| <img src="https://www.google.com/s2/favicons?domain=cisco.com&sz=128" width="50" alt="Cisco"> | **CCST Networking** · Cisco Certified Support Technician | Cisco | `2026‑06` | `PrUY-u8wz` | [![View](https://img.shields.io/badge/VIEW%20CERT-76FF33?style=flat-square)](https://nishu2402.github.io/Certificates/Cisco/Cisco%20Certified%20Support%20Technician%20Networking.pdf) |
-| <img src="https://www.google.com/s2/favicons?domain=cisco.com&sz=128" width="50" alt="Cisco"> | **CCST IT Support** · Cisco Certified Support Technician | Cisco | `2026‑06` | `hvhp-4w67` | [![View](https://img.shields.io/badge/VIEW%20CERT-76FF33?style=flat-square)](https://nishu2402.github.io/Certificates/Cisco/Cisco%20Certified%20Support%20Technician%20IT%20Support.pdf) |
-| <img src="https://www.google.com/s2/favicons?domain=courses.redteamleaders.com&sz=128" width="50" alt="Red Team Leaders"> | **CRTOM** · Certified Red Team Operations Management | Red Team Leaders | `2026‑01` | — | [![View](https://img.shields.io/badge/VIEW%20CERT-76FF33?style=flat-square)](https://nishu2402.github.io/Certificates/red%20team%20leaders/Certified%20Red%20Team%20Operations%20Management%20%28CRTOM%29.pdf) |
-| <img src="https://www.google.com/s2/favicons?domain=courses.redteamleaders.com&sz=128" width="50" alt="Red Team Leaders"> | **CLLMSE** · Certified LLM Security Expert | Red Team Leaders | `2026‑07` | — | [![View](https://img.shields.io/badge/VIEW%20CERT-76FF33?style=flat-square)](https://nishu2402.github.io/Certificates/red%20team%20leaders/Certified%20LLM%20Security%20Expert%20%28CLLMSE%29.pdf) |
-| <img src="https://www.google.com/s2/favicons?domain=courses.redteamleaders.com&sz=128" width="50" alt="Red Team Leaders"> | **CLLMSP** · Certified LLM Security Professional | Red Team Leaders | `2026‑06` | — | [![View](https://img.shields.io/badge/VIEW%20CERT-76FF33?style=flat-square)](https://nishu2402.github.io/Certificates/red%20team%20leaders/Certified%20LLM%20Security%20Professional%20%28CLLMSP%29.pdf) |
-| <img src="https://www.google.com/s2/favicons?domain=courses.redteamleaders.com&sz=128" width="50" alt="Red Team Leaders"> | **CTIGA** · Threat Intelligence & Governance Analyst | Red Team Leaders | `2026‑01` | — | [![View](https://img.shields.io/badge/VIEW%20CERT-76FF33?style=flat-square)](https://nishu2402.github.io/Certificates/red%20team%20leaders/Certified%20Threat%20Intelligence%20%26%20Governance%20Analyst%28CTIGA%29.pdf) |
-| <img src="https://www.google.com/s2/favicons?domain=courses.redteamleaders.com&sz=128" width="50" alt="Red Team Leaders"> | **CCEP** · Certified Cybersecurity Educator Professional | Red Team Leaders | `2026‑01` | — | [![View](https://img.shields.io/badge/VIEW%20CERT-76FF33?style=flat-square)](https://nishu2402.github.io/Certificates/red%20team%20leaders/Certified%20Cybersecurity%20Educator%20Professional%20%28CCEP%29.pdf) |
-| <img src="https://www.google.com/s2/favicons?domain=courses.redteamleaders.com&sz=128" width="50" alt="Red Team Leaders"> | **Foundations of Log Analysis for Cyber Defense** | Red Team Leaders | `2026‑01` | — | [![View](https://img.shields.io/badge/VIEW%20CERT-76FF33?style=flat-square)](https://nishu2402.github.io/Certificates/red%20team%20leaders/Log%20Analysis.pdf) |
-| <img src="https://www.google.com/s2/favicons?domain=eccouncil.org&sz=128" width="50" alt="EC-Council"> | **EHE** · Ethical Hacker Essentials | EC-Council | `2026‑01` | **`96%`** · `ECC8416329075` | [![View](https://img.shields.io/badge/VIEW%20CERT-76FF33?style=flat-square)](https://nishu2402.github.io/Certificates/EC%20COUNCIL/EHE/EHE_Certificate.pdf) |
-| <img src="https://www.google.com/s2/favicons?domain=courses.redteamleaders.com&sz=128" width="50" alt="Red Team Leaders"> | **CCPC** · Certified C++ Practitioner | Red Team Leaders | `2026‑01` | — | [![View](https://img.shields.io/badge/VIEW%20CERT-76FF33?style=flat-square)](https://nishu2402.github.io/Certificates/red%20team%20leaders/Certified%20C%2B%2B%20Practitioner%20%28CCPC%29.pdf) |
-| <img src="https://www.google.com/s2/favicons?domain=hackviser.com&sz=128" width="50" alt="Hackviser"> | **CORE** · Certified Cybersecurity Foundations | Hackviser | `2026‑07` | `HV-CORE-13I8JBOO` | [![View](https://img.shields.io/badge/VIEW%20CERT-76FF33?style=flat-square)](https://nishu2402.github.io/Certificates/Hackviser/Certified%20Cybersecurity%20Foundations%20%28CORE%29.pdf) |
-| <img src="https://www.google.com/s2/favicons?domain=cisco.com&sz=128" width="50" alt="Cisco"> | **CCNA Security** · Cisco Certified Network Associate Security (training) | Sysap Technologies | `2023‑07` | `Training certificate` | [![View](https://img.shields.io/badge/VIEW%20CERT-76FF33?style=flat-square)](https://nishu2402.github.io/Certificates/Cisco/CCNA%20training.pdf) |
-| <img src="https://www.google.com/s2/favicons?domain=courses.redteamleaders.com&sz=128" width="50" alt="Red Team Leaders"> | **CHTAP** · Certified Human Trafficking Awareness Professional | Red Team Leaders | `2026‑06` | — | [![View](https://img.shields.io/badge/VIEW%20CERT-76FF33?style=flat-square)](https://nishu2402.github.io/Certificates/red%20team%20leaders/Certified%20Human%20Trafficking%20Awareness%20Professional%20%28CHTAP%29.pdf) |
-| <img src="https://www.google.com/s2/favicons?domain=ets.org&sz=128" width="50" alt="ETS"> | **TOEFL iBT** | ETS | `2024‑07` | `91 / 120` | [![View](https://img.shields.io/badge/VIEW%20CERT-76FF33?style=flat-square)](https://nishu2402.github.io/Certificates/TOEFL.pdf) |
+| <img src="https://www.google.com/s2/favicons?domain=eccouncil.org&sz=128" width="20" alt="EC-Council"> | **CPENT** · Certified Penetration Tester Professional | EC-Council | `2024‑11` | `ECC6970842153` | [![View](https://img.shields.io/badge/VIEW%20CERT-76FF33?style=flat-square)](https://nishu2402.github.io/Certificates/EC%20COUNCIL/CPENT/CPENT-Certificate.pdf) |
+| <img src="https://www.google.com/s2/favicons?domain=eccouncil.org&sz=128" width="20" alt="EC-Council"> | **CEH Master** · Certified Ethical Hacker Master | EC-Council | `2024‑04` | `ECC1382059467` | [![View](https://img.shields.io/badge/VIEW%20CERT-76FF33?style=flat-square)](https://nishu2402.github.io/Certificates/EC%20COUNCIL/CEH%20MASTERS/CEH_Master_Certificate.pdf) |
+| <img src="https://www.google.com/s2/favicons?domain=eccouncil.org&sz=128" width="20" alt="EC-Council"> | **CEH Practical** | EC-Council | `2024‑04` | `180/200` · `ECC7804965321` | [![View](https://img.shields.io/badge/VIEW%20CERT-76FF33?style=flat-square)](https://nishu2402.github.io/Certificates/EC%20COUNCIL/CEH%20PRACTICAL/CEH_Practical_Certificate.pdf) |
+| <img src="https://www.google.com/s2/favicons?domain=eccouncil.org&sz=128" width="20" alt="EC-Council"> | **CEH v13** · Certified Ethical Hacker | EC-Council | `2025‑12` | `ID 776964` | [![View](https://img.shields.io/badge/VIEW%20CERT-76FF33?style=flat-square)](https://nishu2402.github.io/Certificates/EC%20COUNCIL/CEH%20/CEH%20v13/ECC-Evaluation-Certificate.pdf) |
+| <img src="https://www.google.com/s2/favicons?domain=eccouncil.org&sz=128" width="20" alt="EC-Council"> | **CEH** · Certified Ethical Hacker | EC-Council | `2024‑01` | `91.2%` · `ECC5081642397` | [![View](https://img.shields.io/badge/VIEW%20CERT-76FF33?style=flat-square)](https://nishu2402.github.io/Certificates/EC%20COUNCIL/CEH%20/CEH%20v12/CEH_Certificate.pdf) |
+| <img src="https://www.google.com/s2/favicons?domain=eccouncil.org&sz=128" width="20" alt="EC-Council"> | **CHFI** · Computer Hacking Forensic Investigator | EC-Council | `2023‑12` | `90.7%` · `ECC4925367081` | [![View](https://img.shields.io/badge/VIEW%20CERT-76FF33?style=flat-square)](https://nishu2402.github.io/Certificates/EC%20COUNCIL/CHFI/CHFI_Certificate.pdf) |
+| <img src="https://s3.amazonaws.com/thinkific-import/1003487/lUsavwvSF6CHisDPSezg_Mastermind%20Seal%20LeadAuditor%202048x2028.png" width="20" alt="Mastermind"> | **ISO/IEC 27001:2022 Lead Auditor** | Mastermind | `2026‑01` | `ttuf1fci7e` | [![View](https://img.shields.io/badge/VIEW%20CERT-76FF33?style=flat-square)](https://nishu2402.github.io/Certificates/master%20mind/ISO%2027001_2022%20Lead%20Auditor.pdf) |
+| <img src="https://s3.amazonaws.com/thinkific-import/1003487/lUsavwvSF6CHisDPSezg_Mastermind%20Seal%20LeadAuditor%202048x2028.png" width="20" alt="Mastermind"> | **ISO/IEC 27701:2025 Lead Auditor** | Mastermind | `2026‑06` | `e0b15gpw6t` | [![View](https://img.shields.io/badge/VIEW%20CERT-76FF33?style=flat-square)](https://nishu2402.github.io/Certificates/master%20mind/ISO%2027701_2025%20Lead%20Auditor.pdf) |
+| <img src="https://www.google.com/s2/favicons?domain=cisco.com&sz=128" width="20" alt="Cisco"> | **CCST Cybersecurity** · Cisco Certified Support Technician | Cisco | `2026‑06` | `wETwJ-48cp` | [![View](https://img.shields.io/badge/VIEW%20CERT-76FF33?style=flat-square)](https://nishu2402.github.io/Certificates/Cisco/Cisco%20Certified%20Support%20Technician%20Cybersecurity.pdf) |
+| <img src="https://www.google.com/s2/favicons?domain=cisco.com&sz=128" width="20" alt="Cisco"> | **CCST Networking** · Cisco Certified Support Technician | Cisco | `2026‑06` | `PrUY-u8wz` | [![View](https://img.shields.io/badge/VIEW%20CERT-76FF33?style=flat-square)](https://nishu2402.github.io/Certificates/Cisco/Cisco%20Certified%20Support%20Technician%20Networking.pdf) |
+| <img src="https://www.google.com/s2/favicons?domain=cisco.com&sz=128" width="20" alt="Cisco"> | **CCST IT Support** · Cisco Certified Support Technician | Cisco | `2026‑06` | `hvhp-4w67` | [![View](https://img.shields.io/badge/VIEW%20CERT-76FF33?style=flat-square)](https://nishu2402.github.io/Certificates/Cisco/Cisco%20Certified%20Support%20Technician%20IT%20Support.pdf) |
+| <img src="https://www.google.com/s2/favicons?domain=courses.redteamleaders.com&sz=128" width="20" alt="Red Team Leaders"> | **CRTOM** · Certified Red Team Operations Management | Red Team Leaders | `2026‑01` | — | [![View](https://img.shields.io/badge/VIEW%20CERT-76FF33?style=flat-square)](https://nishu2402.github.io/Certificates/red%20team%20leaders/Certified%20Red%20Team%20Operations%20Management%20%28CRTOM%29.pdf) |
+| <img src="https://www.google.com/s2/favicons?domain=courses.redteamleaders.com&sz=128" width="20" alt="Red Team Leaders"> | **CLLMSP** · Certified LLM Security Professional | Red Team Leaders | `2026‑06` | — | [![View](https://img.shields.io/badge/VIEW%20CERT-76FF33?style=flat-square)](https://nishu2402.github.io/Certificates/red%20team%20leaders/Certified%20LLM%20Security%20Professional%20%28CLLMSP%29.pdf) |
+| <img src="https://www.google.com/s2/favicons?domain=courses.redteamleaders.com&sz=128" width="20" alt="Red Team Leaders"> | **CTIGA** · Threat Intelligence & Governance Analyst | Red Team Leaders | `2026‑01` | — | [![View](https://img.shields.io/badge/VIEW%20CERT-76FF33?style=flat-square)](https://nishu2402.github.io/Certificates/red%20team%20leaders/Certified%20Threat%20Intelligence%20%26%20Governance%20Analyst%28CTIGA%29.pdf) |
+| <img src="https://www.google.com/s2/favicons?domain=courses.redteamleaders.com&sz=128" width="20" alt="Red Team Leaders"> | **CCEP** · Certified Cybersecurity Educator Professional | Red Team Leaders | `2026‑01` | — | [![View](https://img.shields.io/badge/VIEW%20CERT-76FF33?style=flat-square)](https://nishu2402.github.io/Certificates/red%20team%20leaders/Certified%20Cybersecurity%20Educator%20Professional%20%28CCEP%29.pdf) |
+| <img src="https://www.google.com/s2/favicons?domain=courses.redteamleaders.com&sz=128" width="20" alt="Red Team Leaders"> | **Foundations of Log Analysis for Cyber Defense** | Red Team Leaders | `2026‑01` | — | [![View](https://img.shields.io/badge/VIEW%20CERT-76FF33?style=flat-square)](https://nishu2402.github.io/Certificates/red%20team%20leaders/Log%20Analysis.pdf) |
+| <img src="https://www.google.com/s2/favicons?domain=eccouncil.org&sz=128" width="20" alt="EC-Council"> | **EHE** · Ethical Hacker Essentials | EC-Council | `2026‑01` | **`96%`** · `ECC8416329075` | [![View](https://img.shields.io/badge/VIEW%20CERT-76FF33?style=flat-square)](https://nishu2402.github.io/Certificates/EC%20COUNCIL/EHE/EHE_Certificate.pdf) |
+| <img src="https://www.google.com/s2/favicons?domain=cyberwarfare.live&sz=128" width="20" alt="Cyberwarfare Labs"> | **CSF** · Cloud Security Fundamentals | Cyberwarfare Labs | `2026‑11` | `6b076b71ad503cfdbcd039c1` | [![View](https://img.shields.io/badge/VIEW%20CERT-76FF33?style=flat-square)](https://nishu2402.github.io/Certificates/Cyberwarfare%20Labs/Cloud%20Security%20Fundamentals%20%28CSF%29.pdf) |
+| <img src="https://www.google.com/s2/favicons?domain=hackviser.com&sz=128" width="20" alt="Hackviser"> | **CORE** · Certified Cybersecurity Foundations | Hackviser | `2026‑07` | `HV-CORE-13I8JBOO` | [![View](https://img.shields.io/badge/VIEW%20CERT-76FF33?style=flat-square)](https://nishu2402.github.io/Certificates/Hackviser/Certified%20Cybersecurity%20Foundations%20%28CORE%29.pdf) |
+| <img src="https://www.google.com/s2/favicons?domain=courses.redteamleaders.com&sz=128" width="20" alt="Red Team Leaders"> | **CCPC** · Certified C++ Practitioner | Red Team Leaders | `2026‑01` | — | [![View](https://img.shields.io/badge/VIEW%20CERT-76FF33?style=flat-square)](https://nishu2402.github.io/Certificates/red%20team%20leaders/Certified%20C%2B%2B%20Practitioner%20%28CCPC%29.pdf) |
+| <img src="https://www.google.com/s2/favicons?domain=cisco.com&sz=128" width="20" alt="Cisco"> | **CCNA Security** · Cisco Certified Network Associate Security (training) | Sysap Technologies | `2023‑07` | `Training certificate` | [![View](https://img.shields.io/badge/VIEW%20CERT-76FF33?style=flat-square)](https://nishu2402.github.io/Certificates/Cisco/CCNA%20training.pdf) |
+| <img src="https://www.google.com/s2/favicons?domain=courses.redteamleaders.com&sz=128" width="20" alt="Red Team Leaders"> | **CHTAP** · Certified Human Trafficking Awareness Professional | Red Team Leaders | `2026‑06` | — | [![View](https://img.shields.io/badge/VIEW%20CERT-76FF33?style=flat-square)](https://nishu2402.github.io/Certificates/red%20team%20leaders/Certified%20Human%20Trafficking%20Awareness%20Professional%20%28CHTAP%29.pdf) |
+| <img src="https://www.google.com/s2/favicons?domain=ets.org&sz=128" width="20" alt="ETS"> | **TOEFL iBT** | ETS | `2024‑07` | `91 / 120` | [![View](https://img.shields.io/badge/VIEW%20CERT-76FF33?style=flat-square)](https://nishu2402.github.io/Certificates/TOEFL.pdf) |
 
 </div>
 
@@ -907,7 +930,7 @@ class NisargChasmawala_MissionPlan:
 SELECT * FROM elite_security_engineers
 WHERE alias     = 'HEAVEN'
   AND name      = 'Nisarg Chasmawala'
-  AND certs     IN ('CPENT','CEH_Master','CHFI','ISO_27001','ISO_27701','CEH_v13','CCST','CLLMSE','CLLMSP')
+  AND certs     IN ('CPENT','CEH_Master','CHFI','ISO_27001','ISO_27701','CEH_v13','CCST','CLLMSP')
   AND location  = 'Birmingham, England, United Kingdom'
   AND status    = 'ACTIVE'
   AND mission   = 'MAKING_DIGITAL_WORLD_SAFER';
